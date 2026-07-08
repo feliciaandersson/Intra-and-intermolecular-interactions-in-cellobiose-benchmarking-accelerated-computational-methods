@@ -64,7 +64,6 @@ Directory:
 example_ORCA/
 ├── run.py
 ├── run.sh
-└── README.md
 ```
 
 ---

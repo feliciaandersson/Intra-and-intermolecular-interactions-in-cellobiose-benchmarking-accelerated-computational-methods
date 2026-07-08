@@ -1,8 +1,8 @@
-# Intra- and intermolecular interactions in cellobiose: Benchmarking accelerated multiscale methods
+# Intra- and intermolecular interactions in cellobiose: Benchmarking accelerated computational methods for cellulose
 
 This repository contains the structures and calculation scripts associated with the manuscript
 
-> **Intra- and intermolecular interactions in cellobiose: Benchmarking accelerated multiscale methods**
+> **Intra- and intermolecular interactions in cellobiose: Benchmarking accelerated computational methods for cellulose**
 
 ## Repository structure
 
