@@ -8,6 +8,7 @@ This repository contains the structures and calculation scripts associated with 
 
 ```
 .
+.
 ├── structures/
 │   ├── CREST_2kbt_dimers/
 │   ├── CREST_2kbt_monomers/
@@ -21,21 +22,18 @@ This repository contains the structures and calculation scripts associated with 
 │   │   ├── xTB-GFN1/
 │   │   └── xTB-GFN2/
 │   └── scans/
-│       ├── fragments/
-│       │   ├── B3LYP-D3/
-│       │   ├── CHARMM/
-│       │   ├── G-xTB/
-│       │   ├── MACE-omol-0/
-│       │   ├── omega-B97M-V/
-│       │   ├── PBE-D3/
-│       │   ├── xTB-GFN1/
-│       │   └── xTB-GFN2/
-│       └── (chain-chain / sheet-sheet scan .db files, one per method)
+│       └── fragments/
+│           ├── B3LYP-D3/
+│           ├── CHARMM/
+│           ├── G-xTB/
+│           ├── MACE-omol-0/
+│           ├── omega-B97M-V/
+│           ├── PBE-D3/
+│           ├── xTB-GFN1/
+│           └── xTB-GFN2/
 ├── scripts/
-│   ├── example_ORCA/
-│   │   ├── run.py
-│   │   └── run.sh
-│   └── README.md
+│   └── example_ORCA/
+├── CHARMM_input/
 └── README.md
 ```
 
@@ -53,8 +51,16 @@ Structures are stored as ASE databases (`.db`) and organised according to their 
 
 See [`structures/README.md`](structures/README.md) for full details.
 
+
 ### `scripts/`
 Contains scripts used to run and reproduce the electronic structure and ML calculations reported in the manuscript, via a common ASE calculator interface. See [`scripts/README.md`](scripts/README.md) for full details.
+
+
+### `CHARMM_input/`
+
+Contains CHARMM-format structure files (`.data`) for cellobiose conformers and crystal structures, together with a LAMMPS input script (`lmp_minim.in`) for energy minimization.
+
+See [`CHARMM_input/README.md`](CHARMM_input/README.md) for full details.
 
 ## Requirements
 
