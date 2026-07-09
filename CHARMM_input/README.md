@@ -5,6 +5,8 @@ input for LAMMPS energy minimization of cellobiose conformers, along with the
 LAMMPS input script used to run the minimization.
 
 # Directory structure
+```
+.
 CHARMM_input/
 ├── input_cis_cellobiose_DFTB_GFN2_opt_atomic.data
 ├── input_trans_cellobiose_DFTB_GFN2_opt_atomic.data
@@ -14,8 +16,9 @@ CHARMM_input/
 ├── input_Exp_sheet-sheet.data
 ├── lmp_minim.in
 └── README.md
-## Contents
+```
 
+## Contents
 | File | Description |
 |---|---|
 | `input_cis_cellobiose_DFTB_GFN2_opt_atomic.data` | Input - Cis cellobiose conformer, geometry optimized at the DFTB (GFN2) level |
